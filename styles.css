@@ -1,0 +1,27 @@
+h1{
+    color: blue;
+    background-color: rgb(151, 151, 255);
+    text-align: right;
+}
+
+a{
+    color: yellow;
+}
+a:hover{
+    color: indigo;
+    background-color: aqua;
+}
+
+a:active{
+color: greenyellow;
+background-color: tomato;
+}
+
+ul{
+    color: yellow;
+    background-color: blue;
+}
+
+body{
+ background-image: url(./img/moorish-pattern_644416-582.jpg)
+}
